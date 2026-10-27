@@ -1,0 +1,559 @@
+﻿page_manual_test_perif
+LEDR
+LEDG
+LEDB
+LASER1
+LASER2
+IN1
+IN2
+Vbattery
+Encoder
+Acc rawx
+Acc rawy
+Null enc
+errors
+RX
+TX
+Test man. Peripherie Scheinw.
+Drucker
+
+RXX
+counter
+Rs232
+Rs232 EIN
+%
+Warnung - Batterie laden
+WinkelX
+WinkelY
+(deg)
+page_risultati
+X %1
+Y %2
+I Lux/25m3
+H mm4
+X %5
+Y %6
+I Lux/25m7
+H mm8
+X %9
+Y %10
+I Lux/25m11
+H mm12
+X %13
+Y %14
+I Lux/25m15
+H mm16
+X %17
+Y %18
+I Lux/25m19
+H mm20
+X %21
+Y %22
+I Lux/25m23
+H mm24
+Kennz.
+Kunde
+Km
+Bediener
+page_centraggio
+-6% INCL
+-7% INCL
+FARO1
+Quota2
+Kalibrierung
+filtro
+ottico
+offset x
+offset y
+m
+Luxmeter Kalib.
+q
+tiks
+mm per tik
+mm init
+H mm
+0% INCL
+-1% INCL
+-2% INCL
+-3% INCL
+-4% INCL
+-5% INCL
+Opt Gain anabb-fend
+Opt Gain abb
+1% -> N pixels
++1% INCL
++2% INCL
++3% INCL
++4% INCL
++5% INCL
+setpoint Vertikal
+deviation H
+LPF di X% (Wert: 0...1)
+Anab Visu X
+LW
+Dem anab vis
+Banda inv
+Mittel lux
+step contr
+step mittel
+ty
+tx
+page_test
+FARO2
+posiz pixel y
+X %
+Y %
+I Lux/25m
+FARO3
+Kameramodul wird initialisiert..
++ %
+- %
+page_warm_up
+page_intro
+page_home
+page_settings
+Zuruck
+Nivel
+Anzeige
+Einstellungen
+Info
+Test perif
+Start bitmap
+Kill program
+page_Impostazioni
+Setup 1
+Setup 2
+Setup 3
+Setup 4
+Setup 5
+Setup 6
+Setup 7
+witere Setups ...
+page_Setup1
+tolleranza V in pixel (es: 10)
+quanti mm su pannello in fondo
+alla Kamera ottica per singolo
+pixel sul display (es: 0.1250)
+tolleranza H in pixel (es: 10)
+correzione inclinazione V
+Tol > 1: minore inclinazione V
+Tol < 1: maggiore inclinazione V
+Tol
+Y
+SALVA
+traduzioni1
+HALOGEN
+XENON
+LED
+MATRIX
+Fernlicht rechts
+Fernlicht links
+Abblendlicht rechts
+Abblendlicht links
+Quote zurücksetzen
+Nebelscheinwerfer rechts
+Nebelscheinwerfer links
+PRÜFBERICHT
+FAHRZEUGDATEN
+Kunde
+Kennz.
+ABBLENDLICHT
+Scheinwerferhöhe (cm)
+Scheinwerfertyp
+Neigung Scheinwerfer (%)
+Vertikale Ausrichtung rechts
+Horizontale Ausrichtung rechts
+Beleuchtungsstärke rechts (Lux/25 m)
+Vertikale Ausrichtung links
+Horizontale Ausrichtung links
+Beleuchtungsstärke links (Lux/25 m)
+FERNLICHT
+NEBELSCHEINWERFER
+rechts asymmetrisch
+links asymmetrisch
+symmetrisch
+PRÜFDATEN
+Datum
+Startzeit
+Endzeit
+Bedienername
+HINWEISE
+BESTA.
+NICHT BESTA.
+Lichtstärke rechts (kcd/1 m)
+Lichtstärke links (kcd/1 m)
+Lichtstärkebereich min/max (kcd)
+Ergebnis Lichtstärke rechts
+Ergebnis Lichtstärke links
+Beleuchtungsdifferenz rechts/links (%)
+page_Setup2
+quanti mm di altezza della Kamera
+ottica per singolo impulso
+da ingresso Encoder
+page_Setup3
+Batteriestand in Volt
+Aktuelle Batteriespannung (Volt)
+unter diesem Grenzwert
+Warnmeldung wird ausgegeben
+Offset (V)
+Filter der Batteriespannungsmessung
+0 < Koeffizient < 1
+TIKS
+Aktivieren %
+Deaktivieren %
+page_Info
+Modell
+FW-version
+Seriennummer
+Lokale IP
+Produktion
+CPU
+SW-Version
+Edit
+page_Enter_Password
+Passwort eingeben
+Passwort korrekt
+Enter
+page_edit_info
+Save
+Restart
+page_Intro_bitmap
+Importazione di immagine bitmap intro.bmp
+da penna USB chiamata IMPORT a terminale video
+USB-Import
+page_Setup4
+Importazione di script python MW28912.py
+GET Version script
+page_Display
+page_anim_speed
+quanti millisecondi di periodo fra una
+schermata e la successiva durante
+l'animazione iniziale (es: 500)
+page_main_menu
+page_Setup5
+Importazione di sfondi bitmap per Version digitale di pattern
+ottico da Kamera, da penna USB chiamata IMPORT
+a terminale video
+Anabbagliante
+Abbagliante
+Fendinebbia
+page_printer_main
+Bericht zum Drucken auswählen
+(Test: 1 ... 100)
+Test:
+Kennz.
+99
+Kunde1
+page_Setup6
+Scelta fra report di percentuale di allineamento dei fari oppure
+di semplice PASS o FAIL da stampare su scontrino
+Percentuale
+page_Setup7
+Minima intensit luminosa in Kcd/1m per Fernlicht
+Massima intensit luminosa in Kcd/1m per Fernlicht
+Minima intensit luminosa in Kcd/1m per Abblendlicht
+Massima intensit luminosa in Kcd/1m per Abblendlicht
+traduzioni2
+Scheinwerferhöhe (mm)
+Scheinwerferhöhe (inch)
+Rechts Scheinwerfer-Lichtintensität(KLux/1m)
+Links Scheinwerfer-Lichtintensität(KLux/1m)
+Problem mit der Kamera
+Kamera Initial...
+GERÄTEDATEN
+Marke: TopAuto
+Modell:
+Seriennr:
+FAHRZEUGINFO
+Fahrzeug: ...................
+Kz:
+Kunde:
+ABBLENDLICHT
+Re(KCD):
+Re(Lux/25m):
+Re(stat H):
+Re(stat V):
+Li(KCD):
+Li(Lux/25m):
+Li(stat H):
+Li(stat V):
+FERNLICHT
+NEBELSCHEIN.
+Diff R-L ABL(%):
+Diff R-L FL(%):
+Neigung (%):
+Hohe(cm):
+Unterschrift.......................
+page_Impostazioni2
+Setup 8
+Setup 9
+Setup 10
+Setup 11
+Setup 12
+Setup 13
+Setup 14
+page_Setup8
+Aktual. OS via WEB
+IP:
+CMD5
+CMD1
+CMD2
+CMD3
+CMD4
+Loading ...
+CMD6
+CMD7
+CMD8
+CMD9
+WLAN wählen und Passwort eingeben····
+SSID
+Passwort
+Bitte scannen…
+Verbindungsinfos·····
+Status Datenaustausch Server
+CODE-SW VERS-SW TIMESTAMP
+WiFi-Name…
+Verbinden·
+WiFi
+WiFi scan
+Next >>
+<< Back
+page_Setup10
+Importazione di 3 scripts python da penna USB chiamata IMPORT
+a terminale video, necessari per l'utilizzo del WiFi
+wifi_scan.py
+wifi_connect.py
+wifi_status.py
+page_Setup11
+ogni quanti secondi il terminale video
+deve rilevare il livello di potenza del
+WiFi ed aggiornare la relativa icona
+(Wert consentito: non inferiore a 10 sec)
+expected Wert: .. 40 .. 30 .. 20 ..
+high - medium - low
+contatore di Mess. potenza WiFi
+page_lingue_select
+Italiano
+English
+Deutsch
+Francais
+page_information
+Seriennummer
+page_inform_edit
+page_screen
+Datum
+Uhrzeit
+Display-Helligkeit
+Bildschirmschoner-Timeout (min)
+page_screensaver
+page_ld_screensave
+Importazione di filmato screensaver.avi da penna USB
+chiamata IMPORT a terminale video
+page_printer
+Name/Firma
+Adresse
+USt Nr.
+Telefon
+page_anydesk
+ID-Anydesk HBA100X
+Lokale IP 1
+Lokale IP HBA100X:
+Anydesk aktivie.
+Anydesk deaktivie.
+page_settaggi
+page_bolla_setup
+X
+Z
+1 Grad pro Teilung auf dem Raster
+Gerät so aufstellen, dass es möglichst waagrecht steht
+so waagerecht wie möglich; dann SPEICHERN drücken
+Zentralpos. X=90 und Y=90 der elektronischen Libelle übernehmen
+Toleranz
+page_alig_bubble
+Electronic Level
+page_dis_rpi_ssaver
+Aktivieren or Deaktivieren default screensaver
+operativ Rasbian OS of terminal video
+Aktivie.
+Deaktivie.
+page_Setup12
+Taste drücken, um den Verlauf zu löschen
+der Prüfberichte des Scheinwerferprüfers
+Löschen
+page_Setup13
+Coefficiente angolare
+Intercetta sull'Asse delle ordinate
+Relazione lineare fra intensit luminosa espressa
+in KLux/1m e Kcd/1m: retta per ottenere la
+luminosit in KLux/1m partendo da Kcd/1m
+page_Setup14
+Larghezza del filtro ottico gaussiano
+per la Kamera (in pixels): maggiore
+la larghezza, maggiore il filtraggio.
+Inserire solo numeri dispari (es: 21)
+page_Impostazioni3
+Setup 15
+Setup 16
+Setup 17
+Setup 18
+Setup 19
+Setup 20
+Setup 21
+page_dis_app_ssaver
+Aktivieren or Deaktivieren custom screensaver
+page_Setup15
+Traslazione su x di centraggio Fernlicht
+Traslazione su y di centraggio Fernlicht
+Traslazione su x di centraggio Abblendlicht
+Traslazione su y di centraggio Abblendlicht
+Traslazione su x di centraggio fendinebbia
+Traslazione su y di centraggio fendinebbia
+Kalib. di centraggio
+page_Setup16
+First line (0 ... 319)
+Final line (0 ... 319)
+First column (0 ... 629)
+Last column (0 ... 629)
+Ritaglio dell'immagine da Kamera
+page_Setup17
+numero di tacche offset x (1 tacca = 10 pixels)
+numero di tacche offset y (1 tacca = 10 pixels)
+Offset del Max punto (x,y) dell'intensit ottica
+dell'Fernlicht, in modo che il Max si trovi
+al centro del globulo del pattern ottico
+page_Setup18
+offset x in pixels rispetto al punto di massima intensit ottica
+offset y in pixels rispetto al punto di massima intensit ottica
+Manipolazione delle caratteristiche della
+Linie di demarcazione per l'Abblendlicht
+coefficiente angolare della Linie inclinata
+page_Setup19
+Importazione di files di Daten da penna USB chiamata IMPORT
+MW289_12.fis
+MW289_12.inf
+MW289_12.int
+MW289_12.ris
+MW289_12.set
+page_Setup20
+Esportazione di files di Daten da terminale video
+a penna USB chiamata IMPORT
+page_connect_PC
+Pc's IP Address
+Port di ascolto
+INVIO
+page_Setup21
+Coefficiente angolare (m)
+Intercetta sull'Achse delle ordinate (q)
+Relazione lineare fra intensit luminosa in Lux/25m
+reale e intensit luminosa in Lux/25m mostrata
+a video per il Scheinw. Abbl.
+page_Setup22
+a video per il Scheinw. Fernl.
+page_Setup23
+a video per il Scheinw. fendinebbia
+page_Impostazioni4
+Setup 22
+Setup 23
+Setup 24
+Setup 25
+Setup 26
+Setup 27
+Setup 28
+Setup 29
+page_Setup2_2
+numero di impulsi da Eingang Encoder
+per 1mm di altezza di Kamera ottica
+altezza iniziale della Kamera ottica
+Azzeramento quota da Encoder
+tiks da Encoder
+quote H in mm
+Monitor Encoder
+Quota1
+Delete quote
+page_Setup24
+Sistem various info
+RAM
+KAMERA EIN
+KAMERA AUS
+page_Setup25
+Minima intensit luminosa in LUX/25m per Fernlicht
+Massima intensit luminosa in LUX/25m per Fernlicht
+Minima intensit luminosa in LUX/25m per Abblendlicht
+Massima intensit luminosa in LUX/25m per Abblendlicht
+Minima intensit luminosa in LUX/25m per fendinebbia
+Massima intensit luminosa in LUX/25m per fendinebbia
+Indietro
+Nr of messages received from PC
+Status Scambio Daten con l'applicazione PC Windows
+Nr of Valid Messagges received from PC
+Last message received from PC
+message here
+Sprache 5
+Sprache 6
+Sprache 7
+Sprache 8
+GET ID
+1% -> N pixels anab.
+1% -> N pixels abb.
+OPTICAL Gain
+Il Wert viene impostato
+solo se diverso da -1
+Questo Wert non viene salvato!
+Per salvarlo andare nelle Einst.
+lux_
+ROL
+YAW
+PITCH
+HV Tollerance
+Impulsi Encoder altezza
+Spann. Batt.
+Import script py
+Import digital background
+Percentage / pass
+Livelli intensita' Scheinw.
+Setup OS via web
+Import script py wifi
+Reading WIFI signal
+Delete History report
+Helligkeit Calc.
+Larghezza filtro gaussiano
+Verifica
+Kalib. centraggio
+Crop Kamera
+Offset Max Fernlicht
+Setup Linie Abblendlicht
+Importa Daten
+Esporta Daten
+Calcolo lux Abblendlicht
+CENTRA ANABB.
+CENTRA ABB.
+Calcolo lux Fernlicht
+Calcolo lux fendinebbia
+System info
+Gain ottico Scheinw.
+Kalib. inclinazione
+Back
+Gain ottico della
+Kamera per
+i vari Scheinw.
+Alogeno
+Xenon
+Led
+Matrix
+edit1
+Wert da 0 a 100
+Fatto
+Einschalten, auf –4% ausrichten und stabile Werte abwarten
+Punktposition
+Kamera-Luxwert
+Koeff. m Neigung
+Koeff. q Neigung
+Koeff m lux
+Koeff q lux
+Nenn-Lux des Scheinwerfers
+Vor dem Fortfahren stabile Werte abwarten!!
+luxoff
+lux0
+Kalibrierung von Neigung und Helligkeit
+KALIB. ABL.
+KALIB. FL.

@@ -179,6 +179,7 @@ def autoexp(image_input, image_view, cache):
         ok_str = "OK" if cache['autoexp_ok'] else "..."
         px_lux = cache.get('px_lux', 0)
         cache['autoexp_debug_msg'] = f"max:{r} perc:{perc:.2f}% exp:{int(exp_new)} px_lux:{px_lux:.1f} [{ok_str}]"
+        logging.debug(f"[AUTOEXP] max:{r} perc:{perc:.3f}% perc_ok:{perc_ok} exp_old:{int(exp_old)} exp_new:{int(exp_new)} ok:{ok_str}")
 
     except Exception as e:
         logging.error(f"autoexp PID error: {e}")

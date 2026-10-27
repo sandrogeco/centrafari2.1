@@ -1,0 +1,564 @@
+ï»¿page_manual_test_perif
+LEDR
+LEDG
+LEDB
+LASER1
+LASER2
+IN1
+IN2
+Vbattery
+Encoder
+Acc rawx
+Acc rawy
+Zero enc
+errori
+RX
+TX
+Test manuale periferica centra-fari
+Stampa
+ 
+RXX
+counter
+Rs232
+Rs232 ON
+%
+Attenzione - ricaricare la batteria
+angoloX
+angoloY
+(deg)
+page_risultati
+X %1
+Y %2
+I Lux/25m3
+H mm4
+X %5
+Y %6
+I Lux/25m7
+H mm8
+X %9
+Y %10
+I Lux/25m11
+H mm12
+X %13
+Y %14
+I Lux/25m15
+H mm16
+X %17
+Y %18
+I Lux/25m19
+H mm20
+X %21
+Y %22
+I Lux/25m23
+H mm24
+Targa
+Cliente
+Km
+Operatore
+page_centraggio
+-6% INCL
+-7% INCL
+FARO1
+Quota2
+Calibrazione
+filtro
+ottico
+offset x
+offset y
+m
+Taratura luxometro
+q
+tiks
+mm per tik
+mm init
+H mm
+0% INCL
+-1% INCL
+-2% INCL
+-3% INCL
+-4% INCL
+-5% INCL
+Opt gain anabb-fend
+Opt gain abb
+1% -> N pixels
++1% INCL
++2% INCL
++3% INCL
++4% INCL
++5% INCL
+setpoint verticale
+deviazione H letta
+LPF di X% (valore: 0...1)
+Anab Visu X
+LW
+Dem anab vis
+Banda inv
+Media lux
+step contr
+step media
+ty
+tx
+page_test
+FARO2
+posiz pixel y
+X %
+Y %
+I Lux/25m
+FARO3
+Avvio telecamera in corso ......
++ %
+- %
+page_warm_up
+page_intro
+page_home
+page_settings
+BACK
+Bolla
+Display
+Impostazioni
+Info
+Test perif
+Intro bitmap
+Kill program
+page_Impostazioni
+Setup 1
+Setup 2
+Setup 3
+Setup 4
+Setup 5
+Setup 6
+Setup 7
+altri Setups ...
+page_Setup1
+tolleranza V in pixel (es: 10)
+quanti mm su pannello in fondo
+alla camera ottica per singolo 
+pixel sul display (es: 0.1250)
+tolleranza H in pixel (es: 10)
+correzione inclinazione V
+Tol > 1: minore inclinazione V
+Tol < 1: maggiore inclinazione V
+Tol
+Y
+SALVA
+traduzioni1
+ALOGENO
+XENON
+LED
+MATRIX
+abbagliante destro
+abbagliante sinistro
+anabbagliante destro
+anabbagliante sinistro
+Azzera quota
+fendinebbia destro
+fendinebbia sinistro
+TEST REPORT
+VEHICLE DATA
+Customer
+Plate
+LOW BEAM HEADLIGHTS
+Headlight height (cm)
+Headlight Type
+Headlight tilt (%)
+Right headlight vertical alignment
+Right headlight horizontal alignment
+Right headlight illuminance (Lux/25m)
+Left headlight vertical alignment
+Left headlight horizontal alignment
+Left headlight illuminance (Lux/25m)
+HIGH BEAM HEADLIGHTS
+FOG LIGHTS
+right asimmetric
+left asimmetric
+simmetric
+TEST DATA
+Date
+Begin time
+End time
+Operator Name
+NOTES
+PASS
+FAIL
+Right headlight luminous intensity (kcd/1m)
+Left headlight luminous intensity (kcd/1m)
+Luminous intensity range min/max (kcd)
+Right headlight luminous intensity result
+Left headlight luminous intensity result
+Illuminance difference Right/Left (%)
+page_Setup2
+quanti mm di altezza della camera
+ottica per singolo impulso
+da ingresso encoder
+page_Setup3
+Livelli di batteria espressi in Volt
+Tensione corrente di batteria (Volt)
+sotto questa soglia
+saremo avvisati
+correttore (V)
+filtraggio lettura Tensione corrente di batteria
+0 < coefficiente < 1
+TIKS
+Abilita %
+Disabilita %
+page_Info
+Modello
+Versione FW
+Serial number
+Ip locale
+Produzione
+CPU
+Versione SW
+Edit
+page_Enter_Password
+Inserire password
+password corretta
+Enter
+page_edit_info
+Salva
+Riavvia
+page_Intro_bitmap
+Importazione di immagine bitmap intro.bmp
+da penna USB chiamata IMPORT a terminale video
+Carica da USB
+page_Setup4
+Importazione di script python MW28912.py
+GET Version script
+page_Display
+page_anim_speed
+quanti millisecondi di periodo fra una
+schermata e la successiva durante
+l'animazione iniziale (es: 500)
+page_main_menu
+page_Setup5
+Importazione di sfondi bitmap per versione digitale di pattern
+ottico da telecamera, da penna USB chiamata IMPORT
+a terminale video
+Anabbagliante
+Abbagliante
+Fendinebbia
+page_printer_main
+Selezionare la sessione di test da stampare
+(Test: 1 ... 100)
+Test: 
+targa
+99
+Customer1
+page_Setup6
+Scelta fra report di percentuale di allineamento dei fari oppure
+di semplice PASS o FAIL da stampare su scontrino
+Percentuale
+page_Setup7
+Minima intensità luminosa in Kcd/1m per abbagliante
+Massima intensità luminosa in Kcd/1m per abbagliante
+Minima intensità luminosa in Kcd/1m per anabbagliante
+Massima intensità luminosa in Kcd/1m per anabbagliante
+traduzioni2
+Headlight height (mm)
+Headlight height (inches)
+Right headlight luminous intensity (KLux/1m)
+Left headlight luminous intensity (KLux/1m)
+Problema sulla telecamera
+Avvio telecamera in corso ...
+DATI STRUMENTAZIONE
+Marca: Top Auto
+Model:
+Serie Nr:
+INFO AUTOMOBILE
+Veicolo: .......................
+Targa:
+Cliente:
+ANABBAGLIANTI
+Destr(KCD):
+Destr(Lux/25m):
+Destr(stat H):
+Destr(stat V):
+Sin(KCD):
+Sin(Lux/25m):
+Sin(stat H):
+Sin(stat V):
+ABBAGLIANTI
+FENDINEBBIA
+Diff DX-SX Anab(%):
+Diff DX-SX Abb(%):
+Inclinaz (Gradi):
+Altezza (cm):
+Firma ...............................
+page_Impostazioni2
+Setup 8
+Setup 9
+Setup 10
+Setup 11
+Setup 12
+Setup 13
+Setup 14
+page_Setup8
+Update OS via WEB
+IP:
+CMD5
+CMD1
+CMD2
+CMD3
+CMD4
+Loading ...
+CMD6
+CMD7
+CMD8
+CMD9
+Selezionare la rete WiFi desiderata e inserire la password
+SSID
+Password
+Attendere, scansione in corso...
+Informazioni connessione
+Stato scambio dati con server qui
+CODIC-SW VERS-SW TIMESTAMP
+Nome wifi qui...
+Connessione
+WiFi
+Scan WiFi
+Avanti >>
+<< Indietro
+page_Setup10
+Importazione di 3 scripts python da penna USB chiamata IMPORT
+a terminale video, necessari per l'utilizzo del WiFi
+wifi_scan.py
+wifi_connect.py
+wifi_status.py
+page_Setup11
+ogni quanti secondi il terminale video
+deve rilevare il livello di potenza del
+WiFi ed aggiornare la relativa icona
+(valore consentito: non inferiore a 10 sec)
+valori attesi: ... 40 ... 30 ... 20 ...
+ottimo - medio - basso
+contatore di misure potenza WiFi
+page_lingue_select
+Italiano
+English
+Deutsch
+Français
+page_information
+Numero seriale
+page_inform_edit
+page_screen
+Data
+Ora
+Luminosità display
+Timeout screensaver (min)
+page_screensaver
+page_ld_screensave
+Importazione di filmato screensaver.avi da penna USB
+chiamata IMPORT a terminale video
+page_printer
+Nome/Azienda
+Indirizzo
+Partita IVA
+Telefono
+page_anydesk
+ID-Anydesk centra-fari
+Ip locale 1
+IP locale del centra-fari:
+Abilita Anydesk
+Disabilita Anydesk
+page_settaggi
+page_bolla_setup
+X
+Z
+1 grado a divisione sulla griglia
+Sistemare il centrafari sul pavimento in modo che sia
+più orizzontale possibile, poi premere su SALVA per
+acquisire la posizione centrale X=90 e Y=90 della bolla elettronica
+Tolleranza
+page_alig_bubble
+Bolla elettronica
+page_dis_rpi_ssaver
+Abilitare o disabilitare lo screensaver di default del sistema
+operativo Rasbian OS del terminale video
+Abilita
+Disabilita
+page_Setup12
+Premere il bottone per cancellare lo storico
+dei report di test dei centrafari
+Cancella
+page_Setup13
+Coefficiente angolare 
+Intercetta sull'asse delle ordinate
+Relazione lineare fra intensità luminosa espressa
+in KLux/1m e Kcd/1m: retta per ottenere la
+luminosità in KLux/1m partendo da Kcd/1m
+page_Setup14
+Larghezza del filtro ottico gaussiano
+per la telecamera (in pixels): maggiore
+la larghezza, maggiore il filtraggio.
+Inserire solo numeri dispari (es: 21)
+page_Impostazioni3
+Setup 15
+Setup 16
+Setup 17
+Setup 18
+Setup 19
+Setup 20
+Setup 21
+page_dis_app_ssaver
+Abilitare o disabilitare lo screensaver custom
+page_Setup15
+Traslazione su x di centraggio abbagliante
+Traslazione su y di centraggio abbagliante
+Traslazione su x di centraggio anabbagliante
+Traslazione su y di centraggio anabbagliante
+Traslazione su x di centraggio fendinebbia
+Traslazione su y di centraggio fendinebbia 
+Calibrazione di centraggio
+page_Setup16
+Riga iniziale (0 ... 319)
+Riga finale (0 ... 319)
+Colonna iniziale (0 ... 629)
+Colonna finale (0 ... 629)
+Ritaglio dell'immagine da telecamera
+page_Setup17
+numero di tacche offset x (1 tacca = 10 pixels)
+numero di tacche offset y (1 tacca = 10 pixels)
+Offset del massimo punto (x,y) dell'intensità ottica
+dell'abbagliante, in modo che il massimo si trovi
+al centro del globulo del pattern ottico
+page_Setup18
+offset x in pixels rispetto al punto di massima intensità ottica
+offset y in pixels rispetto al punto di massima intensità ottica
+Manipolazione delle caratteristiche della
+linea di demarcazione per l'anabbagliante
+coefficiente angolare della linea inclinata
+page_Setup19
+Importazione di files di dati da penna USB chiamata IMPORT
+MW289_12.fis
+MW289_12.inf
+MW289_12.int
+MW289_12.ris
+MW289_12.set
+page_Setup20
+Esportazione di files di dati da terminale video
+a penna USB chiamata IMPORT
+page_connect_PC
+Indirizzo IP del PC
+Porta di ascolto
+INVIO
+page_Setup21
+Coefficiente angolare (m)
+Intercetta sull'asse delle ordinate (q)
+Relazione lineare fra intensità luminosa in Lux/25m
+reale e intensità luminosa in Lux/25m mostrata 
+a video per il faro anabbagliante
+page_Setup22
+a video per il faro abbagliante
+page_Setup23
+a video per il faro fendinebbia
+page_Impostazioni4
+Setup 22
+Setup 23
+Setup 24
+Setup 25
+Setup 26
+Setup 27
+Setup 28
+Setup 29
+page_Setup2_2
+numero di impulsi da ingresso encoder
+per 1mm di altezza di camera ottica
+altezza iniziale della camera ottica
+Azzeramento quota da encoder
+tiks da encoder
+quota H in mm
+Monitor encoder
+Quota1
+Cancella quota
+page_Setup24
+Info varie di sistema
+RAM
+CAMERA ON
+CAMERA OFF
+page_Setup25
+Minima intensità luminosa in LUX/25m per abbagliante
+Massima intensità luminosa in LUX/25m per abbagliante
+Minima intensità luminosa in LUX/25m per anabbagliante
+Massima intensità luminosa in LUX/25m per anabbagliante
+Minima intensità luminosa in LUX/25m per fendinebbia
+Massima intensità luminosa in LUX/25m per fendinebbia
+Indietro
+Num Messaggi Ricevuti dal PC
+Stato Scambio Dati con l'applicazione PC Windows
+Num Messaggi Validi Ricevuti dal PC
+Ultimo Messaggio Ricevuto dal PC
+messaggio qui
+Lingua 5
+Lingua 6
+Lingua 7
+Lingua 8
+GET ID
+ROL
+YAW
+PITCH
+button1
+SALVATAGGIO IN CORSO
+Tolleranza HV
+Impulsi encoder altezza
+Tensione batteria
+Importa script py
+Importa sfondi digitale
+Percentuale / pass
+Livelli intensita' fari
+Setup OS via web
+Importa script py wifi
+Lettura segnale wifi
+Cancella storico report
+Calcolo luminosita'
+Larghezza filtro gaussiano
+Verifica
+Ip vpn 1
+IP vpn del centra-fari:
+Aggiorna
+Campioni filtro (max 99)
+0.5 gradi a divisione sulla griglia
+betaX_f
+0.5 grado a divisione sulla griglia
+Calibrazione centraggio
+Crop telecamera
+Offset massimo abbagliante
+Setup linea anabbagliante
+Importa dati
+Esporta dati
+Calcolo lux anabbagliante
+Lux nominali anabbagliante
+Lux nominali abbagliante
+Tolleranza Orizzontale
+Tolleranza Verticale
+INIZIA CALIBRAZIONE
+Calcolo lux abbagliante
+Calcolo lux fendinebbia
+Info sistema
+Gain ottico fari
+Calibrazione inclinazione
+.
+Back
+Gain ottico della
+telecamera per
+i vari fari
+Alogeno
+Xenon
+Led
+Matrix
+edit1
+Valori da 0 a 100
+Fatto
+Accendere, posizionare a -4% e attendere valori stabili
+Posizione punto
+valore lux camera
+coeff m inclinazione
+coeff q inclinazione
+coeff m lux
+coeff q lux
+lux nominali faro
+Attendere valori stabili prima di continuare!!
+luxoff
+lux0
+Calibrazione inclinazione e luminosità
+CALIBRA ANABB.
+CALIBRA ABB.

@@ -1,0 +1,31 @@
+{
+    "DEBUG": false,
+    "CAMERA": true,
+    "COMM": true,
+    "AUTOEXP": true,
+    "width": 630,
+    "height": 320,
+    "window_shift_x": 278,
+    "window_shift_y": 130,
+    "crop_center": [
+        319,
+        206
+    ],
+    "crop_w": 315,
+    "crop_h": 320,
+    "brightness": 0,
+    "contrast": 100,
+    "saturation": 0,
+    "exposure_absolute": 1000,
+    "lux_sft_x": 0,
+    "lux_sft_y": 0,
+    "lux_w": 10,
+    "lux_h": 10,
+    "cam_g": 0.22,
+    "cam_c": 0,
+    "port": 28500,
+    "TOV": 50,
+    "TOH": 50,
+    "x_coeff_pixel_m": 1.375,
+    "y_coeff_pixel_m": 1.375
+}

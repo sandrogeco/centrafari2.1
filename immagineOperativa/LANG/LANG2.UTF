@@ -1,0 +1,564 @@
+﻿page_manual_test_perif
+LEDR
+LEDG
+LEDB
+LASER1
+LASER2
+IN1
+IN2
+Vbattery
+Encoder
+Acc rawx
+Acc rawy
+Zero enc
+errors
+RX
+TX
+Headlamp aligner manual test
+Printer
+ 
+RXX
+counter
+Rs232
+Rs232 ON
+%
+Warning - Charge battery
+angleX
+angleY
+(deg)
+page_results
+X %1
+Y %2
+I Lux/25m3
+H mm4
+X %5
+Y %6
+I Lux/25m7
+H mm8
+X %9
+Y %10
+I Lux/25m11
+H mm12
+X %13
+Y %14
+I Lux/25m15
+H mm16
+X %17
+Y %18
+I Lux/25m19
+H mm20
+X %21
+Y %22
+I Lux/25m23
+H mm24
+Plate
+Client
+Km
+Operator
+page_centering
+-6% INCL
+-7% INCL
+LAMP1
+Quote2
+Calibration
+filter
+optic
+offset x
+offset y
+m
+Luxmeter calib.
+q
+tiks
+mm/tik
+mm init
+H mm
+0% INCL
+-1% INCL
+-2% INCL
+-3% INCL
+-4% INCL
+-5% INCL
+Opt gain anabb-fend
+Opt gain abb
+1% -> N pixels
++1% INCL
++2% INCL
++3% INCL
++4% INCL
++5% INCL
+setpoint vertical
+deviation H 
+LPF of X% (value: 0...1)
+Anab Visu X
+LW
+Dem anab vis
+Banda inv
+Media lux
+step contr
+step media
+ty
+tx
+page_test
+LAMP2
+posit pixel y
+X %
+Y %
+I Lux/25m
+LAMP3
+Camera loading ......
++ %
+- %
+page_warm_up
+page_intro
+page_home
+page_settings
+BACK
+LEVEL
+Display
+Settings
+Info
+Test perif
+Intro bitmap
+Kill program
+page_Settings
+Setup 1
+Setup 2
+Setup 3
+Setup 4
+Setup 5
+Setup 6
+Setup 7
+other Setups ...
+page_Setup1
+V tolerance in pixel (e.g. 10)
+mm on panel at rear of
+optical chamber per single
+pixel on display (e.g. 0.1250)
+H tolerrance in pixel (e.g 10)
+V tilt correction
+Tol > 1: lower V tilt
+Tol < 1: higher V tilt
+Tol
+Y
+SAVE
+translate1
+HALOGEN
+XENON
+LED
+MATRIX
+Right High Beam
+Left High Beam
+Right Low Beam
+Left Low Beam
+Reset Quote
+Right Fog Light
+Left Fog Light
+TEST REPORT
+VEHICLE DATA
+Customer
+Plate
+LOW BEAM HEADLIGHTS
+Headlight height (cm)
+Headlight Type
+Headlight tilt (%)
+Right headlight vertical alignment
+Right headlight horizontal alignment
+Right headlight illuminance (Lux/25m)
+Left headlight vertical alignment
+Left headlight horizontal alignment
+Left headlight illuminance (Lux/25m)
+HIGH BEAM HEADLIGHTS
+FOG LIGHTS
+right asimmetric
+left asimmetric
+simmetric
+TEST DATA
+Date
+Begin time
+End time
+Operator Name
+NOTES
+PASS
+FAIL
+Right headlight luminous intensity (kcd/1m)
+Left headlight luminous intensity (kcd/1m)
+Luminous intensity range min/max (kcd)
+Right headlight luminous intensity result
+Left headlight luminous intensity result
+Illuminance difference Right/Left (%)
+page_Setup2
+How many mm of chamber height
+for every encoder pulse
+from encoder input
+page_Setup3
+Battery Level expressed in Volt
+Actual battery voltage (Volt)
+Below this limit
+Allert!
+Offset (V)
+Filter of battery voltage reading 
+0 < coefficient < 1
+TIKS
+Enable %
+Disable %
+page_Info
+Model
+FW Version
+Serial number
+Local IP
+Production
+CPU
+SW Version
+Edit
+page_Enter_Password
+Enter password
+password correct
+Enter
+page_edit_info
+save
+restart
+page_Intro_bitmap
+Import bitmap image intro.bmp
+from USB drive IMPORT to display
+Load from USB
+page_Setup4
+Import Python script MW28912.py
+GET script version
+page_Display
+page_anim_speed
+millisecons interval between
+various screens during 
+startup animation  (e.g. : 500)
+page_main_menu
+page_Setup5
+Import bitmap backgrounds for digital pattern
+for camera, from USB drive IMPORT
+to display
+Low Beam
+High Beam
+Fog Beam
+page_printer_main
+Select report to be printed
+(Test: 1 ... 100)
+Test: 
+plate
+99
+Customer1
+page_Setup6
+Select headlamp alignment, report with %
+or simple PASS/FAIL receipt printout
+Percentage
+page_Setup7
+Minimum High beam intensity in Kcd/1m
+Maximum High beam intensity in Kcd/1m
+Minimum Low beam intensity in Kcd/1m
+Maximum Low beam intensity in Kcd/1m
+tranlsate2
+Headlight height (mm)
+Headlight height (inches)
+Right headlight luminous intensity (KLux/1m)
+Left headlight luminous intensity (KLux/1m)
+Camera Problem
+Camera Loading  ...
+DEVICE DATA
+Brand: Top Auto
+Model:
+Serie Nr:
+VEHICLE INFO
+Vehicle: .......................
+Plate:
+Client:
+LOW BEAM
+Right(KCD):
+Right(Lux/25m):
+Right(stat H):
+Right(stat V):
+Left(KCD):
+Left(Lux/25m):
+Left(stat H):
+Left(stat V):
+HIGH BEAM
+FOG BEAM
+Diff R-L LowB(%):
+Diff R-L HighB(%):
+Inclinat (%):
+Height (cm):
+Signature...........................
+page_Setup2
+Setup 8
+Setup 9
+Setup 10
+Setup 11
+Setup 12
+Setup 13
+Setup 14
+page_Setup8
+Update OS via WEB
+IP:
+CMD5
+CMD1
+CMD2
+CMD3
+CMD4
+Loading ...
+CMD6
+CMD7
+CMD8
+CMD9
+Select WiFi net and enter password
+SSID
+Password
+Wait, scanning...
+Connection informations
+Data exchange status with server
+CODE-SW VERS-SW TIMESTAMP
+WiFi name...
+Connecting
+WiFi
+Scan WiFi
+Next >>
+<< Back
+page_Setup10
+Import 3 Python scripts from USB drive IMPORT 
+to display, required for WiFi
+wifi_scan.py
+wifi_connect.py
+wifi_status.py
+page_Setup11
+Every how many seconds the display 
+must detect WiFi signal level 
+and update icon
+(acceptable value: not inferior to 10 sec)
+expected value: .. 40 .. 30 .. 20 ..
+high - medium - low
+WIFI power meter
+page_lingue_select
+Italiano
+English
+Deutsch
+Francais
+page_information
+Serial Number
+page_inform_edit
+page_screen
+Date
+Time
+Display brightness
+Timeout screensaver (min)
+page_screensaver
+page_ld_screensave
+Import screensaver.avi video from USB 
+drive IMPORT to display
+page_printer
+Name/Company
+Address
+VAT Nr.
+Phone
+page_anydesk
+ID-Anydesk HBA100X
+Local IP 1
+Local IP HBA100X:
+Enable Anydesk
+Disable Anydesk
+page_setings
+page_level_setup
+X
+Z
+1 degree per grid division
+Place the headlamp tester on the floor  
+as horizontal as possible, then press SAVE
+to acquire the electronic level center position X=90 and Y=90
+Tollerance
+page_alig_level
+Electronic Level
+page_dis_rpi_ssaver
+Enable or Disable default screensaver
+ Rasbian OS of display
+Enable
+Disable
+page_Setup12
+Press the button to delete the headlamp
+tester test report history
+Delete
+page_Setup13
+Coefficiente angolare 
+Intercetta sull'asse delle ordinate
+Relazione lineare fra intensit  luminosa espressa
+in KLux/1m e Kcd/1m: retta per ottenere la
+luminosit  in KLux/1m partendo da Kcd/1m
+page_Setup14
+Larghezza del filtro ottico gaussiano
+per la telecamera (in pixels): maggiore
+la larghezza, maggiore il filtraggio.
+Inserire solo numeri dispari (es: 21)
+page_setup3
+Setup 15
+Setup 16
+Setup 17
+Setup 18
+Setup 19
+Setup 20
+Setup 21
+page_dis_app_ssaver
+Enable or Disable custom screensaver
+page_Setup15
+High beam X shift
+High beam Y shift
+Low beam X shift
+Low beam Y shift
+Fog lamp X shift
+Fog lamp Y shift
+Centering calibration
+page_Setup16
+First line (0 ... 319)
+Final line (0 ... 319)
+First column (0 ... 629)
+Last column (0 ... 629)
+camera image cropping
+page_Setup17
+numero di tacche offset x (1 tacca = 10 pixels)
+numero di tacche offset y (1 tacca = 10 pixels)
+Offset del massimo punto (x,y) dell'intensit  ottica
+dell'abbagliante, in modo che il massimo si trovi
+al centro del globulo del pattern ottico
+page_Setup18
+offset x in pixels rispetto al punto di massima intensit  ottica
+offset y in pixels rispetto al punto di massima intensit  ottica
+Manipolazione delle caratteristiche della
+linea di demarcazione per l'anabbagliante
+coefficiente angolare della linea inclinata
+page_Setup19
+Import data files from USB drive called IMPORT
+MW289_12.fis
+MW289_12.inf
+MW289_12.int
+MW289_12.ris
+MW289_12.set
+page_Setup20
+Export data files from display to
+USB drive called IMPORT
+page_connect_PC
+Pc's IP Address
+Listening port
+ENTER
+page_Setup21
+Coefficiente angolare (m)
+Intercetta sull'asse delle ordinate (q)
+Relazione lineare fra intensit  luminosa in Lux/25m
+reale e intensit  luminosa in Lux/25m mostrata 
+a video per il faro anabbagliante
+page_Setup22
+a video per il faro abbagliante
+page_Setup23
+a video per il faro fendinebbia
+page_Impostazioni4
+Setup 22
+Setup 23
+Setup 24
+Setup 25
+Setup 26
+Setup 27
+Setup 28
+Setup 29
+page_Setup2_2
+number of encoder input pulses
+for 1mm optical chamber move
+Initial optical chamber height
+Encoder height reset
+encoder ticks
+H height in mm
+encoder monitor
+Quote1
+Delete quote
+page_Setup24
+System various info
+RAM
+CAMERA ON
+CAMERA OFF
+page_Setup25
+Min high beam intensity LUX/25m
+Max high beam intensity LUX/25m
+Min low beam intensity LUX/25m
+Max low beam intensity LUX/25m
+Min fog lamp intensity LUX/25m
+Max fog lamp intensity LUX/25m
+Back
+Nr messages received from PC
+PC APP Data exchange status
+Nr Valid Messagges received from PC
+Last message received from PC
+message here
+Language 5
+Language 6
+Language 7
+Language 8
+GET ID
+ROL
+YAW
+PITCH
+button1
+SAVING IN PROGRESS
+HV Tolerance
+Height encoder pulses
+Battery voltage
+Import py script
+Import digital backgr.
+Percentage / Pass
+Lamp intensity levels
+Setup OS via web
+Import WiFi py script
+WiFi signal reading
+Delete report history
+Brightness calcul.
+Gaussian filter width
+Check
+VPN IP 1
+HBA100X VPN IP:
+Update
+Filter samples (max 99)
+0.5 gradi a divisione sulla griglia
+betaX_f
+0.5 degree per grid division
+Alignment calibration
+Camera cropping
+High beam max offset
+Low beam line setup
+Import data
+Export data
+Low beam lux calculation
+Low beam nominal lux
+High beam nominal lux
+Horizontal tolerance
+Vertical tolerance
+START CALIBRATION
+High Beam lux calc.
+Fog light lux calc.
+System info
+Headlight gain
+Tilt calibration
+.
+Back
+Camera optical 
+gain for
+various lamps
+Halogen
+Xenon
+Led
+Matrix
+edit1
+Values 0 to 100
+Done
+Turn on, set to -4% and wait for stable values
+Center position
+camera lux value
+Tilt coefficient m
+Tilt coefficient q
+Lux coeff m
+Lux coeff q
+Lamp nominal lux
+Wait for stable values before continuing!
+luxoff
+lux0
+Tilt and Brightness calibration
+CALIBRATE LB
+CALIBRATE HB

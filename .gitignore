@@ -1,3 +1,6 @@
 .venv
 __pycache__
 venv/
+altro/immagini_foca/frames_xenon_anabbagliante_foca/
+immagineOperativa_*.tar.gz
+*.swp

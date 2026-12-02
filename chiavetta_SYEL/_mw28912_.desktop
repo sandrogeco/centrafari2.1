@@ -1,0 +1,7 @@
+[Desktop Entry]
+Comment=
+Terminal=false
+Name=mw28912
+Exec=sudo /home/pi/Applications/MW28912/mw28912
+Type=Application
+Icon=cs-user

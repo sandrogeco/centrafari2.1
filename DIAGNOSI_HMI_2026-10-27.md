@@ -172,3 +172,66 @@ frame (480, 640)  min 16  max 16  mean 16.0
 - **Due OpenCV possibili:** ora c'è la 4.5.1 da apt. Se qualcuno lancia anche il comando di setup dal menu di `mw28912` (`pip3 install opencv-contrib-python==4.5.4.60`), quella pip finisce in `/usr/local` e ha la precedenza.
 - **Calibrazione:** dopo aver risolto la camera, l'HMI va calibrato (`tipo_faro calibrazione`). Attualmente ha i valori di default.
 - **Backup fstab:** `/etc/fstab.bak_20261027_115444` sull'HMI.
+
+---
+
+## 7. Altri HMI sistemati con la stessa procedura
+
+| HMI | Data | Esito | Backup fstab |
+|---|---|---|---|
+| 10.25.137.125 ("secondo") | 2026-10-28 | deps + tmpfs ok, `MW28912.py` gira | `/etc/fstab.bak_20261028_103935` |
+| 10.25.38.177 (pannello) | 2026-12-02 | deps + tmpfs ok, `MW28912.py` gira, **camera ok** (frame 0–255, media 17.8) | `/etc/fstab.bak_20261202_120004` |
+
+Procedura via ssh (utente `pi`):
+
+```bash
+scp install.sh pi@<IP>:/home/pi/
+ssh pi@<IP> 'sudo cp /etc/fstab /etc/fstab.bak_$(date +%Y%m%d_%H%M%S)
+             sudo pkill -9 -x mw28912; sudo pkill -9 -f "MW28912\.py"; sudo pkill -9 -x usb_video_captu
+             nohup bash /home/pi/install.sh > /home/pi/install.log 2>&1 < /dev/null &'
+# a install finito: controllare install.log (OpenCV/SciPy/ImageTk), poi
+ssh pi@<IP> 'sudo reboot'
+# verifica
+ssh pi@<IP> 'mount | grep -E " /tmp | /mnt/temp "; pgrep -af "mw28912|MW28912|usb_video"'
+```
+
+---
+
+## 8. Chiavetta USB SYEL: perché non funzionava
+
+Ricostruito dal syslog del pannello 10.25.38.177 (il journal è volatile, `/var/log/syslog` no):
+
+| Ora | Evento |
+|---|---|
+| 10:27:03 | chiavetta inserita a caldo, montata in `/media/pi/SYEL` |
+| 10:27:06 | copiati `autostart.txt`, `config.json`, `_mw28912_.desktop` |
+| 10:27:09 | rinnovato `.refresh_token` → `checkupd.sh` partito |
+| 10:27:16 | **reboot** |
+
+- Sulla chiavetta c'era l'`autoexec.bat` originale (righe separate). `console2` lancia le righe senza aspettare la precedente: `install.sh` e `checkupd.sh` sono partiti **in parallelo**.
+- `checkupd.sh` ha trovato un aggiornamento: `update.sh` termina con `sudo reboot`, che ha interrotto `install.sh` ancora ad `apt-get update`. Nessun pacchetto installato, fstab invariato.
+- Nessun log prima di `install.sh` → impossibile capirlo dal pannello senza il syslog.
+- L'inserimento a caldo funziona: `console2` rileva la chiavetta senza riavvio.
+
+### Nuova chiavetta (`chiavetta_SYEL/`)
+
+- `autoexec.bat`: una riga corta (82 caratteri, CRLF), per non dipendere dal buffer di lettura di `console2`:
+  ```
+  sudo bash -c "cp -f /media/pi/SYEL/setup.sh /home/pi/ && bash /home/pi/setup.sh"
+  ```
+- `setup.sh`: in sequenza, con log in `/home/pi/setup.log`:
+  1. copia file dalla chiavetta
+  2. attesa rete (max 10 minuti)
+  3. `install.sh` (output in `/home/pi/install.log`) + verifica import cv2/scipy/ImageTk
+  4. `checkupd.sh` **solo se il passo 3 è ok**
+
+Lettura di `/home/pi/setup.log`:
+- assente → `autoexec.bat` non eseguito (etichetta chiavetta ≠ `SYEL`, file non nella radice)
+- riga `ERRORE` → passo in cui si è fermato
+- arriva a 4/4 → installazione fatta
+
+Note:
+- Se `checkupd.sh` non trova aggiornamenti non riavvia: serve un **riavvio manuale** perché `/tmp` vada in RAM.
+- La chiavetta **sovrascrive `config.json`** con il default: su un pannello già calibrato la calibrazione si perde.
+- I file vanno nella **radice** della chiavetta, che deve chiamarsi `SYEL` (lo zip `_mw28912_.zip` li contiene in una sottocartella).
+- Non ancora provata su un pannello reale.
